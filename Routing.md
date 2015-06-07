@@ -24,6 +24,8 @@
 - [POST]xmlrpc.php
   - XMLRPCによる投稿？
 
+- パーマリンク設定ごとのルーティング
+
 ## White page
 
 - wp-blog-header.php
